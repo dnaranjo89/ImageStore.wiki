@@ -1,9 +1,12 @@
 ## How to use the API
-There are two way to consume the API:
+To use the API simply make a GET request to the following URL:
 
 * Cached access `http://127.0.0.1:8000/images`
-* Force server to check updates `http://127.0.0.1:8000/f/images`
 
+It is possible to force the server to check if there are changes in the sources if so, fetch this content.
+* Force server to check updates `http://127.0.0.1:8000/images?f`
+
+### Output format
 Aditionally, the response is available in two formats, HTML browsable and JSON by adding the sufix `.api` or `.json`. 
 
 Examples:
