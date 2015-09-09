@@ -11,4 +11,4 @@ Examples:
 * `http://127.0.0.1:8000/f/images.json`
 
 ## Caching images
-Once the images are downloaded by first time they will be stored in the server
+Once the images are downloaded by first time they will be optimized and stored in the server
