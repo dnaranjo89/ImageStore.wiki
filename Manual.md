@@ -6,12 +6,19 @@ To use the API simply make a GET request to the following URL:
 It is possible to force the server to check if there are changes in the sources if so, fetch this content.
 * Force server to check updates `http://127.0.0.1:8000/images?f`
 
-### Output format
-Aditionally, the response is available in two formats, HTML browsable and JSON by adding the sufix `.api` or `.json`. 
+### Output formats
+Beside the required JSON, the API also can be served with a HTML browsable interface. To select between formats use the sufixs `.api` and `json`
 
 Examples:
 * `http://127.0.0.1:8000/images.api`
-* `http://127.0.0.1:8000/f/images.json`
+* `http://127.0.0.1:8000/images.json?f`
 
 ## Caching images
-Once the images are downloaded by first time they will be optimized and stored in the server
+Once the images are downloaded by first time they will be optimized and stored in the server.
+
+Everytime a SCV file is fetched, the file is hashed and the hash is stored. It will be used to check whether the CSV file has change since the last time it was downloaded.
+
+## Compressing images
+For the sake of example, the following are the weights if the default set of images with and without compresion
+* Original set of images 10.8Mb
+* Compressed set of images 2.33Mb **(Saving 78%)** 
