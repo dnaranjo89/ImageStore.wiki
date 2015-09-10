@@ -22,3 +22,9 @@ Everytime a SCV file is fetched, the file is hashed and the hash is stored. It w
 For the sake of example, the following are the weights if the default set of images with and without compresion
 * Original set of images 10.8Mb
 * Compressed set of images 2.33Mb **(Saving 78%)** 
+
+## Assumptions
+* There should be an admin panel to manage the CSV files but for this task was not really necessary so it's not implemented
+* If a CSV file is completely removed, the server will keep the entries in the DB. The entries can be removed from the database 
+ * Removing all the entries from the CSV file (but leaving the file with header)
+ * Removing the CSVFile entry from the database
