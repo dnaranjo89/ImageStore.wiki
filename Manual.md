@@ -25,6 +25,7 @@ For the sake of example, the following are the weights if the default set of ima
 
 ## Assumptions
 * There should be an admin panel to manage the CSV files but for this task was not really necessary so it's not implemented
-* If a CSV file is completely removed, the server will keep the entries in the DB. The entries can be removed from the database 
+* If a CSV file is completely removed, the server will keep the entries in the DB for backup purposes. The entries can be removed from the database:
  * Removing all the entries from the CSV file (but leaving the file with header)
  * Removing the CSVFile entry from the database
+* The only use of the 
