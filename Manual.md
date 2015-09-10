@@ -3,7 +3,7 @@ To use the API simply make a GET request to the following URL:
 
 * Cached access `http://127.0.0.1:8000/images`
 
-It is possible to force the server to check if there are changes in the sources if so, fetch this content.
+It is possible to force the server to check if there are changes in the sources. If so, the server will fetch their content.
 * Force server to check updates `http://127.0.0.1:8000/images?f`
 
 ### Output formats
