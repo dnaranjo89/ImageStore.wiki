@@ -19,7 +19,7 @@ Once the images are downloaded by first time they will be optimized and stored i
 Everytime a SCV file is fetched, the file is hashed and the hash is stored. It will be used to check whether the CSV file has change since the last time it was downloaded.
 
 ## Compressing images
-For the sake of example, the following are the weights if the default set of images with and without compresion
+For the sake of example, the following are the weights of the default set of images with and without compresion
 * Original set of images 10.8Mb
 * Compressed set of images 2.33Mb **(Saving 78%)** 
 
