@@ -2,7 +2,7 @@
 1. Sync the DB and create a superuser
 2. Populate the DB with some CSV files. There are two ways to do it:
  * From the admin panel
- * Make a get request to `http://127.0.0.1:8000/populate` (only available for testing purposes). _Avoid using chrome to access the URL since it makes one quesry when url is type and another when it's submitted so it may create duplicates_
+ * Make a get request to `http://127.0.0.1:8000/populate` (only available for testing purposes). _Avoid using chrome to access the URL since it makes one query when url is type and another when it's submitted so it may create duplicates_
 
 **Note:** If the CSV files are added from the admin panel, the first time the images are requested it will take more time since all of them need to be cached by first time.
 
