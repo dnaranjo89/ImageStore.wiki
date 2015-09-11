@@ -3,20 +3,20 @@ To use the API simply make a GET request to the following URL:
 
 * Cached access `http://127.0.0.1:8000/images`
 
-It is possible to force the server to check if there are changes in the sources. If so, the server will fetch their content.
+It is possible to force the server to check if there are changes in the sources and bring their content to the server.
 * Force server to check updates `http://127.0.0.1:8000/images?f`
 
 ### Output formats
-Beside the required JSON, the API also can be served with a HTML browsable interface. To select between formats use the sufixs `.api` and `json`
+Beside the required JSON, the API also can be served with a HTML browsable interface. To select between formats use the sufixs `.api` and `.json`
 
 Examples:
 * `http://127.0.0.1:8000/images.api`
 * `http://127.0.0.1:8000/images.json?f`
 
 ## Caching images
-Once the images are downloaded by first time they will be optimized and stored in the server.
+When the images are downloaded by first time they will be optimized and stored in the server.
 
-Everytime a SCV file is fetched, the file is hashed and the hash is stored. It will be used to check whether the CSV file has change since the last time it was downloaded.
+Everytime a SCV file is fetched, the file is hashed and the hash is stored. It will be used to check whether the CSV file changed since the last time it was downloaded.
 
 ## Compressing images
 For the sake of example, the following are the weights of the default set of images with and without compresion
@@ -31,7 +31,9 @@ For the sake of example, the following are the weights of the default set of ima
 ## Production server
 I was setting up the production server with Heroku when I realized that it does not support storeing files in it's server. Currently the app generated stores the images in the server so it's not working properly.
 
-The solution would be simply using a S3 to store the images. I've never used any so far but I'm sure Amazon S3 it's really easy to use. I'm not sure if setting the production server is something that is expected for me to do but if so, please let me know and I will gladly do it.
+The solutions could be:
+* Simply using a S3 to store the images. I've never used any so far but I'm sure Amazon S3 it's really easy to use. I'm not sure if setting the production server is something that is expected for me to do but if so, please let me know and I will gladly do it.
+* Serving it from a VPS where you are free to store your content. But this option would requite more effort.
 
 The server is running, but it does not cache the images:
 * https://quiet-wave-8914.herokuapp.com/images.json
