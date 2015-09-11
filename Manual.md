@@ -32,7 +32,7 @@ For the sake of example, the following are the weights of the default set of ima
 I was setting up the production server with Heroku when I realized that it does not support storeing files in it's server. Currently the app generated stores the images in the server so it's not working properly.
 
 The server is running, but it does not cache the images:
-* https://quiet-wave-8914.herokuapp.com/images.json
+* https://quiet-wave-8914.herokuapp.com/images.json (The first time run it's a bit slower since it's a free account in Heroku and the server is sleeping when not used)
 
 The solutions could be:
 * Simply using a S3 to store the images. I've never used any so far but I'm sure Amazon S3 it's really easy to use. I'm not sure if setting the production server is something that is expected for me to do but if so, please let me know and I will gladly do it.
