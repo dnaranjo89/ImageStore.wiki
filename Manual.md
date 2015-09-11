@@ -18,15 +18,15 @@ When the images are downloaded by first time they will be optimized and stored i
 
 Everytime a SCV file is fetched, the file is hashed and the hash is stored. It will be used to check whether the CSV file changed since the last time it was downloaded.
 
+#### Assumptions
+* If a CSV file is completely removed, the server will keep the entries in the DB for backup purposes. The entries can be removed from the database:
+ * Removing all the entries from the CSV file (but leaving the file with header)
+ * Removing the CSVFile entry from the database
+
 ## Compressing images
 For the sake of example, the following are the weights of the default set of images with and without compresion
 * Original set of images 10.8Mb
 * Compressed set of images 2.33Mb **(Saving 78%)** 
-
-## Assumptions
-* If a CSV file is completely removed, the server will keep the entries in the DB for backup purposes. The entries can be removed from the database:
- * Removing all the entries from the CSV file (but leaving the file with header)
- * Removing the CSVFile entry from the database
 
 ## Production server
 I was setting up the production server with Heroku when I realized that it does not support storeing files in it's server. Currently the app generated stores the images in the server so it's not working properly.
