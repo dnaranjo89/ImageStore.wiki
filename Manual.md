@@ -24,8 +24,14 @@ For the sake of example, the following are the weights of the default set of ima
 * Compressed set of images 2.33Mb **(Saving 78%)** 
 
 ## Assumptions
-* There should be an admin panel to manage the CSV files but for this task was not really necessary so it's not implemented
 * If a CSV file is completely removed, the server will keep the entries in the DB for backup purposes. The entries can be removed from the database:
  * Removing all the entries from the CSV file (but leaving the file with header)
  * Removing the CSVFile entry from the database
-* The only use of the 
+
+## Production server
+I was setting up the production server with Heroku when I realized that it does not support storeing files in it's server. Currently the app generated stores the images in the server so it's not working properly.
+
+The solution would be simply using a S3 to store the images. I've never used any so far but I'm sure Amazon S3 it's really easy to use. I'm not sure if setting the production server is something that is expected for me to do but if so, please let me know and I will gladly do it.
+
+The server is running, but it does not cache the images:
+* https://quiet-wave-8914.herokuapp.com/images.json
