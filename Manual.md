@@ -31,9 +31,11 @@ For the sake of example, the following are the weights of the default set of ima
 ## Logs
 A log file is generated with the source errors to be submitted to the image supplier to fix them. The file is located in `logs/image_suppliers_log.txt` 
 
+    ...
     [11/09/2015 10:38:39] INFO The image didn't pass the validation: ['The image has no title, which is required. (URL: https://avatars2.githubusercontent.com/u/11301498?v=3&s=200)']
     [11/09/2015 10:38:39] INFO The image didn't pass the validation: ['The image has no title, which is required. (URL: https://avatars2.githubusercontent.com/u/11301498?v=3&s=200)']
     [11/09/2015 10:38:39] INFO The image didn't pass the validation: ['The URL is not correctly formatted. Enter a valid URL (URL: asdsa)']
+    ...
 
 ## Production server
 I was setting up the production server with Heroku when I realized that it does not support storeing files in it's server. Currently the app generated stores the images in the server so it's not working properly.
